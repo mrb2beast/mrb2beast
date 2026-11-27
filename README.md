@@ -11,6 +11,9 @@ This profile holds the tools behind it. The site, the newsletter and a side proj
 **[claude-code-cron-runner](https://github.com/mrb2beast/claude-code-cron-runner)**
 Runs headless Claude Code jobs on cron: each run in a container, one git commit per run, a Telegram message to stop what you don't like. Runs on a Claude Max subscription, no API key.
 
+**[ai-visibility](https://github.com/mrb2beast/ai-visibility)**
+A Claude Code plugin that checks whether ChatGPT, Perplexity, Gemini and Claude name your brand, and what to fix when they don't. Fake AI crawler check against official IP lists, a prompt set built from your sitemap, outreach drafts for citation gaps, a monthly comparison image. Your own API keys and a hard cost cap. Docs: [mrb2beast.com/tools/ai-visibility](https://mrb2beast.com/tools/ai-visibility).
+
 Next up: a Vale style that flags text that reads like it came out of a language model.
 
 ## What runs on its own, and what doesn't
