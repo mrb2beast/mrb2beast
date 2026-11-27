@@ -4,6 +4,8 @@ Build leverage, not to-do lists.
 
 SEO, AI search, B2B sales and office life, explained simply for people who have to make a product known. One step you can use this week, tested on real projects, with dated numbers.
 
+The same topics as cartoon explainers, each under 10 minutes: [YouTube @MrB2Beast_com](https://www.youtube.com/@MrB2Beast_com).
+
 This profile holds the tools behind it. The site, the newsletter and a side project run on a small server, with Claude Code jobs on a schedule for the recurring work and a veto on top. What proves useful there gets cleaned up and published here.
 
 ## Tools
