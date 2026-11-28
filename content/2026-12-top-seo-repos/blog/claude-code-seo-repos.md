@@ -1,12 +1,12 @@
 ---
-title: "The 10 Best Claude Code SEO Repos on GitHub (2026): SEO, GEO and AEO"
+title: "The 10 Best Claude SEO Skills on GitHub (2026): SEO, GEO and AEO"
 slug: claude-code-seo-repos
-description: "The 10 best open-source SEO, GEO and AEO repos for Claude Code, checked on 2026-11-28: what each one does, how to install it safely, one real user review each, and one prompt that installs all 10."
+description: "The 10 best Claude SEO skills and open-source SEO, GEO and AEO repos for Claude Code, checked on 2026-11-28: what each one does, how to install it safely, one real user review each, and one prompt that installs all 10."
 date: 2026-11-28
-keyword: claude code seo
+keyword: claude seo skills
 ---
 
-# The 10 Best Claude Code SEO Repos on GitHub (2026)
+# The 10 Best Claude SEO Skills on GitHub (2026)
 
 **Short answer:** For a full SEO and GEO audit inside Claude Code, install [claude-seo](https://github.com/AgriciDaniel/claude-seo). For your real Search Console data, add [mcp-gsc](https://github.com/AminForou/mcp-gsc). The other eight below cover content, AI visibility and keyword data. And whatever you install: read it first, star it if you keep it, credit it if you build on it.
 

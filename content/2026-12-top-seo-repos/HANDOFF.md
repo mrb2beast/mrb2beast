@@ -38,7 +38,7 @@ Wichtig dabei:
 
 ## Entscheidungen, die schon gefallen sind
 
-- Haupt-Keyword vorläufig **„claude code seo“** (nur Autocomplete-Signale, keine Zahlen).
+- Haupt-Keyword vorläufig **„claude code seo“** (nur Autocomplete-Signale, keine Zahlen). **Erledigt 2026-11-28 auf dem Mac:** mit DataForSEO-Zahlen jetzt **„claude seo skills“** (590/Monat, KD 11); Titel in `video/youtube.md` und im Artikel angepasst. Slug `/claude-code-seo-repos` noch unverändert.
 - Ranking nach Kriterien (Claude-Code-Fit, Fokus SEO/GEO/AEO, gepflegt, Lizenzdatei, sichere Installation, echte Nutzerstimme). Sterne zählen, entscheiden aber nicht.
 - **Platz 8 / Bonus = eigenes Repo**, 0 Sterne, seit 2026-11-27. Überall offen als „my own repo / full disclosure“ markiert. Bitte so lassen.
 - **Ryze-AI-Adgent/open-seo-mcp-skills** (10.711 Sterne) ist **nicht** in den Top 25: keine unabhängige Stimme, 0 Pull Requests, gehosteter Connector zu Plänen ab 89 USD/Monat. Im Video nur als fair formuliertes Beispiel („not evil, a business model“).

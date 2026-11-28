@@ -23,7 +23,7 @@ Belege dafür als Screenshots in [screenshots/](screenshots/), Quellen in [resea
 
 ## Recherche
 
-- [research/keywords.md](research/keywords.md): DataForSEO lieferte am 2026-11-28 nur Fehler 40100 (nicht autorisiert), Ahrefs hat 0 API-Einheiten. Darum Autocomplete-Signale statt Suchvolumen, und eine fertige Keyword-Liste für später.
+- [research/keywords.md](research/keywords.md): Suchvolumen, CPC und KD aus DataForSEO (2026-11-28, USA, en) plus Autocomplete-Signale. Haupt-Keyword jetzt **claude seo skills** (590/Monat, KD 11) statt „claude code seo“ (90/Monat, fallend).
 - [research/ranking.md](research/ranking.md): Kriterien, die 25, und was geprüft, aber nicht genommen wurde.
 - [research/top25.csv](research/top25.csv): Rohdaten (Sterne, Forks, Lizenz, Daten, Installationsweg).
 - [research/reviews.md](research/reviews.md): unabhängige Reviews je Repo, mit Link, Datum und wörtlichem Zitat.
@@ -38,5 +38,5 @@ Belege dafür als Screenshots in [screenshots/](screenshots/), Quellen in [resea
 - [ ] **Reddit-Links von Hand öffnen** (Skript, Artikel, Newsletter). Reddit war aus der Sandbox gesperrt; die Zitate sind gegen das öffentliche Reddit-Archiv geprüft, nicht gegen die Live-Seite. Gelöscht oder geändert: Zitat raus.
 - [ ] Die Reddit-Belege im Video als Reddit-Karte aus Text bauen (wie X-Karten). Blogs und GitHub-Issues liegen als Screenshots vor.
 - [ ] Ton prüfen bei claude-seo (Platz 1): Lob, Agentur-Test und Werbe-Footer stehen nebeneinander. Das ist fair belegt, aber der Maintainer wird es sehen.
-- [ ] DataForSEO-Zugang in Composio erneuern, dann [research/keywords.md](research/keywords.md) mit Suchvolumen füllen.
+- [x] Suchvolumen in [research/keywords.md](research/keywords.md) (2026-11-28, direkt über die DataForSEO-API; Composio-Verbindung bleibt kaputt).
 - [ ] Neue Bildtypen für die Produktion: `Repo-Karte` (Screenshot der Repo-Seite), `Review-Karte` (Reddit/HN/Blog/Issue), `Code` (Codezeile markiert). Alle anderen Typen gibt es schon.

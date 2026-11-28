@@ -1,13 +1,13 @@
 # YouTube: Titel, Thumbnail, Beschreibung
 
-Stand 2026-11-28. Haupt-Keyword: **claude code seo**. Zweit-Keyword: **seo github** / **claude seo skill github**.
+Stand 2026-11-28. Haupt-Keyword: **claude seo skills** (590/Monat, KD 11). Zweit-Keyword: **claude seo** (720/Monat, KD 8), dazu **best claude code skills** (720/Monat). Zahlen: [../research/keywords.md](../research/keywords.md). Bis 2026-11-28 war es „claude code seo“ (nur 90/Monat, fallend).
 
 ## Titel
 
 | | Titel | Länge |
 |---|---|---|
-| A (Hauptvorschlag) | The 5 BEST Claude Code SEO Repos. Don't Just STEAL Them \| GEO & AEO 2026 | 72 Zeichen |
-| B (Test & Compare) | You Installed a 33,000-Star SEO Skill. Did You READ It? \| Claude Code SEO | 73 Zeichen |
+| A (Hauptvorschlag) | The 5 BEST Claude SEO Skills. Don't Just STEAL Them \| GEO & AEO 2026 | 68 Zeichen |
+| B (Test & Compare) | You Installed a 33,000-Star SEO Skill. Did You READ It? \| Claude SEO | 68 Zeichen |
 
 ## Thumbnail-Idee
 
@@ -18,7 +18,7 @@ Variante für B: Lupe über einem Terminal, Wort **READ IT?**
 ## Beschreibung
 
 ```
-The 5 best Claude Code SEO repos on GitHub for SEO, GEO and AEO in 2026, plus one bonus. And the three lines of small print that come with every free repo: read it before you run it, star it if you use it, credit it if you build on it.
+The 5 best Claude SEO skills and repos for Claude Code on GitHub, for SEO, GEO and AEO in 2026, plus one bonus. And the three lines of small print that come with every free repo: read it before you run it, star it if you use it, credit it if you build on it.
 
 I searched 474 GitHub repos, read 45 READMEs and looked for real users, not affiliate lists. Checked on 2026-11-28.
 
@@ -60,4 +60,4 @@ Hinweis: „Comment REPOS“ nur stehen lassen, wenn die DM-Strecke für REPOS g
 
 ## Tags
 
-claude code seo, claude seo skill, claude code skills, seo github, github seo tools, geo seo, aeo, generative engine optimization, answer engine optimization, seo mcp server, claude code plugins, ai seo 2026
+claude seo skills, claude seo skill, claude seo, best claude code skills, claude code seo, claude code skills, seo github, github seo tools, geo seo, aeo, generative engine optimization, answer engine optimization, seo mcp server, claude code plugins, ai seo 2026
