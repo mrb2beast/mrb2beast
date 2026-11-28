@@ -171,6 +171,8 @@ The tools return a short message with a code. Claude shows it to you.
 
 ## Test
 
+Status 2026-11-28: offline checks passed (build, tool list over MCP, `missing_key`, `invalid_key` against the real API, error mapping for rate limit, quota, billing, model and safety cases). Live calls with a paid key are not done yet.
+
 `scripts/smoke.mjs` starts the server over stdio, like Claude Code does, and calls one tool:
 
 ```bash
