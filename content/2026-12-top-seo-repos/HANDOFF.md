@@ -50,6 +50,8 @@ Wichtig dabei:
 
 ### 1. DataForSEO-Suchvolumen (der Grund für den Umzug)
 
+**Erledigt 2026-11-28 auf dem Mac.** Ein lokales DataForSEO-MCP gibt es nicht; die direkte API über `seo/tools/dfs.py` (Hetzner-Repo) ging: kostenlose Abfrage `appendix/user_data` = Status 20000, Kosten 0. Suchvolumen, CPC und KD für 30 Keywords stehen in `research/keywords.md` (Kosten 0,13 USD). Haupt-Keyword jetzt **claude seo skills**. Offen: Slug `/claude-code-seo-repos` behalten oder auf `/claude-seo-skills` ändern (Tristans Entscheidung, Seite ist noch nicht live).
+
 - In der Cloud ging DataForSEO nicht: Die alte Composio-Verbindung liefert Fehler 40100, und der claude.ai-Connector „BBpw2“ scheitert mit 404 (wahrscheinlich falsche URL; richtig ist `https://mcp.dataforseo.com/mcp`).
 - Hier auf dem Mac zuerst mit einer **kostenlosen** Abfrage prüfen, ob das lokale DataForSEO-MCP geht (z. B. Konto/`user_data`). Ergebnis Tristan melden.
 - Dann die Liste unter „Wenn DataForSEO wieder geht“ in `research/keywords.md` abfragen: Suchvolumen, CPC, Keyword Difficulty, USA, Englisch. Das kostet ein paar Cent.
@@ -57,6 +59,8 @@ Wichtig dabei:
 - Ändert sich das Haupt-Keyword: Titel in `video/youtube.md` und im Artikel (`blog/claude-code-seo-repos.md`, Frontmatter `title`, `keyword`, H1) anpassen.
 
 ### 2. Reddit-Zitate live prüfen
+
+**Stand 2026-11-28 auf dem Mac: noch nicht geprüft.** Versucht: gstack-Headless-Browser (Reddit: „blocked by network security“), Claude in Chrome (reddit.com ist dort gesperrt: „not allowed due to safety restrictions“), Reddit-API über Composio (`reddit_kongo-chawan`: 429 Too Many Requests, auch einzeln und nach 2,5 Minuten Pause). Nächster Weg: Tristan öffnet die 9 Links selbst, oder Composio-Reddit später noch einmal versuchen (Kommentar-IDs: t1_p9i6ae5, t1_on1okeo, t3_1uyfssp, t1_ouw3cr2, t1_oo91q6c, t1_ou8ra2p, t1_p05r0zf, t1_p8fcf7j, t1_pdgzu52).
 
 Die Cloud konnte Reddit nicht öffnen. Die Zitate sind nur gegen das öffentliche Reddit-Archiv geprüft. Hier im Browser jeden Link öffnen und prüfen, dass der Beitrag noch steht und das Zitat wörtlich stimmt. Gelöscht oder geändert: Zitat aus Skript, Artikel, Newsletter und `research/reviews.md` nehmen und Tristan sagen, was ersetzt werden muss.
 
