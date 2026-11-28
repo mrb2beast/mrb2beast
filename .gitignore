@@ -1,0 +1,9 @@
+# Secrets: never commit keys
+.env
+.env.*
+!.env.example
+
+# Generated images from gemini-tools (default output dir)
+gemini-output/
+
+node_modules/
