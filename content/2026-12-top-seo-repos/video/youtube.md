@@ -35,7 +35,17 @@ If you use one, star it. It's one click, and it's how the people who build this 
 Full Top 10 with install commands: [LINK erst eintragen, wenn mrb2beast.com/claude-code-seo-repos live ist]
 All 25 + one Claude Code prompt that installs them (and reminds you to star them): https://mrb2beast.com/newsletter
 
-CHAPTERS
+0:00 You didn't install it. You stole it.
+1:10 The Monday meeting
+1:33 #5 mcp-gsc: your real Search Console data
+2:29 #4 geo-seo-claude: GEO first (and read the install script)
+3:48 #3 OpenSEO: the open-source Semrush alternative
+4:40 #2 marketingskills: install the shelf, not the shop
+5:32 #1 claude-seo: the full audit (and the footer)
+7:33 Bonus: ai-visibility (my own repo, full disclosure)
+8:23 "Free"? Read where your data goes
+8:44 The 60-second check before you install
+9:12 Homework: star what you use
 ```
 
 ## Angehefteter Kommentar

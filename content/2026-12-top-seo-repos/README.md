@@ -35,5 +35,8 @@ Belege dafür als Screenshots in [screenshots/](screenshots/), Quellen in [resea
 - [ ] Lead-Magnet-Seite für die Top 25 (Newsletter-Anmeldung) bauen, Vorschlag `mrb2beast.com/seo-repos`, Kommentar-Keyword „REPOS“.
 - [ ] Newsletter-Ausgabe ist vorbereitet, **nicht gesendet**. Senden erst nach Freigabe.
 - [ ] Sterne kurz vor dem Upload neu ziehen (die Zahlen im Skript sind vom 2026-11-28).
+- [ ] **Reddit-Links von Hand öffnen** (Skript, Artikel, Newsletter). Reddit war aus der Sandbox gesperrt; die Zitate sind gegen das öffentliche Reddit-Archiv geprüft, nicht gegen die Live-Seite. Gelöscht oder geändert: Zitat raus.
+- [ ] Die Reddit-Belege im Video als Reddit-Karte aus Text bauen (wie X-Karten). Blogs und GitHub-Issues liegen als Screenshots vor.
+- [ ] Ton prüfen bei claude-seo (Platz 1): Lob, Agentur-Test und Werbe-Footer stehen nebeneinander. Das ist fair belegt, aber der Maintainer wird es sehen.
 - [ ] DataForSEO-Zugang in Composio erneuern, dann [research/keywords.md](research/keywords.md) mit Suchvolumen füllen.
 - [ ] Neue Bildtypen für die Produktion: `Repo-Karte` (Screenshot der Repo-Seite), `Review-Karte` (Reddit/HN/Blog/Issue), `Code` (Codezeile markiert). Alle anderen Typen gibt es schon.
