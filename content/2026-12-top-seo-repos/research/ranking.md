@@ -45,15 +45,16 @@ Stand 2026-11-28. Zahlen aus der GitHub-Suche (Sterne, Forks, Lizenz, letzter Pu
 | 21 | [seo-skills/seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) | CLI + MCP | SEOmator: 398 audit rules in 20 categories | 1,002 | MIT | 2026-11-19 |
 | 22 | [leopard627/fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) | Plugin | SEO, AEO, GEO, LLMO audit and fixes | 1,024 | MIT | 2026-11-03 |
 | 23 | [limelit-co/open](https://github.com/limelit-co/open) | Self-hosted + MCP | Self-hosted AI visibility tracking across ChatGPT, Claude, Perplexity, Gemini | 455 | Apache-2.0 | 2026-11-26 |
-| 24 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | Plugin + hosted MCP | SEO/GEO skills on the hosted Ryze connector (your GSC/GA4 go through get-ryze.ai) | 10,711 | MIT | 2026-10-27 |
+| 24 | [saurabhsharma2u/search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp) | MCP | Search Console, Bing Webmaster Tools and GA4 in one MCP server | 334 | MIT | 2026-10-21 |
 | 25 | [danishashko/geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker) | App + CLI + MCP | Open-source AI visibility tracker and AEO audit (ChatGPT, Perplexity, Gemini, AI Mode) | 337 | MIT | 2026-11-11 |
 
 ## Geprüft, aber nicht in der Liste
 
 | Repo | Sterne | Warum nicht |
 |---|---|---|
-| [irinabuht12-oss/marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | 8.499 | Keine Lizenzdatei. Gleicher gehosteter Ryze-Connector wie Platz 24. Mehr Ads als SEO. |
-| [ahrefs/ahrefs-mcp-server](https://github.com/ahrefs/ahrefs-mcp-server) | 100 | Keine Lizenzdatei, letzter Push 2026-02-19. Das README verweist selbst auf den neueren Remote-MCP von Ahrefs. Braucht einen Ahrefs-Plan mit API-Einheiten. |
+| [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10.711 | Skills laufen über den gehosteten Ryze-Connector (`connector.get-ryze.ai`), der Search Console und GA4 verbindet. README: „the connector is free to add“; die Ryze-Pläne kosten laut get-ryze.ai/pricing 89 bis 1.499 USD im Monat, der Connector ist „included on every plan“. Stand 2026-11-28: 0 Pull Requests, 5 Issues (Spam, Eigenwerbung, eine Vorlagen-Mail), keine unabhängige Meinung gefunden. Ryze hat ein Partnerprogramm mit 30 % Provision. Bleibt im Video als Beispiel für „lies, wohin deine Daten gehen“, denn das README sagt es offen. |
+| [irinabuht12-oss/marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | 8.499 | README: „Built by Ryze AI“, gleicher gehosteter Connector. Keine Lizenzdatei, obwohl das README MIT nennt (Issue #4). Mehr Ads als SEO. |
+| [ahrefs/ahrefs-mcp-server](https://github.com/ahrefs/ahrefs-mcp-server) | 100 | README: „This repository is no longer maintained! We have released a remote Ahrefs MCP server“. Der Remote-Server braucht einen bezahlten Plan ab Lite und verbraucht API-Einheiten. |
 | [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) | 2.703 | Der llms.txt-Standard selbst, kein Werkzeug für Claude Code. Google sagt, dass die Suche llms.txt nicht nutzt. |
 | [firecrawl/llmstxt-generator](https://github.com/firecrawl/llmstxt-generator) | 540 | Keine Lizenzdatei, letzter Push 2025-06-17. |
 | [tigerless-labs/seo-ops](https://github.com/tigerless-labs/seo-ops) | 993 | Keine Lizenzdatei. |
